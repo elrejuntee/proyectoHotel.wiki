@@ -6,3 +6,4 @@
 * Mariel Emilse Jimenez - Github(Emijim)
 
 ## Novedades:
+* 09/04 - Creación de la organización, repositorio y documento para la primera evidencia
