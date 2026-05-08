@@ -1,12 +1,10 @@
 ## Integrantes
 
-| Nombre | Usuario GitHub |
-
-| Bruno Razzotti | [@elrejuntee](https://github.com/elrejuntee) |
-| Alexis Saul Lazarte Mansicidor | [@elrejuntee](https://github.com/elrejuntee) |
-| Mariel Emilse Jimenez | [@elrejuntee](https://github.com/elrejuntee) |
-| Fernando Agustin Perez | [@elrejuntee](https://github.com/elrejuntee) |
-| Adriel Delosanto | [@elrejuntee](https://github.com/elrejuntee) |
+- Bruno Razzotti | [Mi GitHub](https://github.com/BrunoRazzotti) |
+- Alexis Saul Lazarte Mansicidor | [Mi GitHub](https://github.com/AlexisLazarte) |
+- Mariel Emilse Jimenez | [Mi GitHub](https://github.com/Emijim) |
+- Fernando Agustin Perez | [Mi GitHub](https://github.com/AgussPerez) |
+- Adriel Delosanto | [Mi GitHub](https://github.com/adriel1364) |
 
 ## Historial de Novedades
 
