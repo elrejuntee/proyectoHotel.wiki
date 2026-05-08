@@ -1,1 +1,20 @@
-Bienvenidos al proyecto de "Gestión de hotel" del grupo "elrejuntee" - ISPC cohorte 2026
+
+# GestHotel — Sistema de Gestión Hotelera
+
+Bienvenidos al repositorio del proyecto **GestHotel**, desarrollado por el equipo **elrejuntee**
+como proyecto integrador del Módulo Full Stack I — ISPC cohorte 2026.
+
+
+## Páginas de la Wiki
+
+- **ABP** — Documento de proyecto con problemática, fundamentación y objetivos.
+- **Casos de Uso** — Especificación de los casos de uso críticos del sistema.
+- **Novedades de equipo** — Integrantes del equipo e historial de novedades.
+- **Sistema de Branching** — Flujo de trabajo en Git adoptado por el equipo.
+
+## Enlaces rápidos
+
+- [Repositorio](https://github.com/elrejuntee/proyectoHotel)
+- Institución: ISPC — Instituto Superior Politécnico Córdoba
+- Año: 2026
+- Docentes: Ivana Córsico / Carolina Ahumada
