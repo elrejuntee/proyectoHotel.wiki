@@ -17,7 +17,7 @@
 
 ---
 
-## 📅 Historial de Novedades
+## Historial de Novedades
 
 ### 09/04/2026
 - Creación de la organización en GitHub.
