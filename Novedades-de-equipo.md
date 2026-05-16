@@ -22,3 +22,11 @@
 - Reunión del equipo para organizar y dar inicio a la Evidencia 2.
 - Se distribuyeron las tareas: maqueta HTML/CSS, casos de uso y sistema de branching.
 - Se definió el flujo de trabajo en Git (sistema de branching).
+
+09/05/2025
+- Se definen los estilos globales según reunión del grupo
+- Se define el esqueleto de cada una de las páginas a trabajar
+- Se sube banco de imágenes para libre uso
+
+14/05/2025
+- Se sube a GitHub el esqueleto de carpetas e imágenes
