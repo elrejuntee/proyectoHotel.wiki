@@ -23,10 +23,14 @@
 - Se distribuyeron las tareas: maqueta HTML/CSS, casos de uso y sistema de branching.
 - Se definió el flujo de trabajo en Git (sistema de branching).
 
-09/05/2025
+09/05/2026
 - Se definen los estilos globales según reunión del grupo
 - Se define el esqueleto de cada una de las páginas a trabajar
 - Se sube banco de imágenes para libre uso
 
-14/05/2025
+14/05/2026
 - Se sube a GitHub el esqueleto de carpetas e imágenes
+
+17/05/2026
+- Nos reunimos para probar toda la web y todos los enlaces, revisamos todo lo que debemos presentar y dejamos listo los documentos 
+- Presentamos evidencia N°2
