@@ -33,4 +33,16 @@
 
 17/05/2026
 - Nos reunimos para probar toda la web y todos los enlaces, revisamos todo lo que debemos presentar y dejamos listo los documentos 
-- Presentamos evidencia N°2
+- Presentación de la Evidencia N°3.
+
+01/06/2026
+- Reunión de equipo para planificar la Evidencia 3 y revisar las correcciones recibidas.
+- Envío de los documentos correspondientes con los accesos correctos.
+
+05/06/2026
+- Reunión de equipo para revisar el proyecto en detalle y brindar soporte mutuo en el desarrollo.
+
+
+07/06/2026
+- Reunión final de seguimiento del proyecto para el cierre de la etapa actual.
+- Presentación de la Evidencia N°3.
