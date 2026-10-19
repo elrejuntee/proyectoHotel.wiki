@@ -46,3 +46,6 @@
 07/06/2026
 - Reunión final de seguimiento del proyecto para el cierre de la etapa actual.
 - Presentación de la Evidencia N°3.
+
+18/10/2026
+- Se Comunica baja de un integrante a partir de la evidencia 6: Bruno Razzotti
