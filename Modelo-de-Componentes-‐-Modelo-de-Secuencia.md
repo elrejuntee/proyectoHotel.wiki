@@ -1,0 +1,1 @@
+[Modelo de Componentes - Modelo de Secuencia](https://docs.google.com/document/d/16ahjgktmdl18e-kai8aSy_2nS2iuMot6-JTzUMhh-Gs/edit?usp=sharing)
