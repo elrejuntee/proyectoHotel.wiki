@@ -12,7 +12,7 @@ como proyecto integrador del Módulo Full Stack I — ISPC cohorte 2026.
 - **Historias de usuario** - Especificación de las historias de usuario de casos de uso de los documentos "Casos de Uso".
 - **DER - MR** - Documento de Diagrama de Entidad-Relación y Modelo Relacional con modificaciones de acuerdo al estado de desarrollo.
 - **BPMN** - Descripción y Diagrama BPMN del proceso de reserva con correcciones.
-- **Modelos de Componentes - Modelo de Secuencia.
+- **Modelos de Componentes - Modelo de Secuencia.**
 - **Novedades de equipo** — Integrantes del equipo e historial de novedades.
 - **Sistema de Branching** — Flujo de trabajo en Git adoptado por el equipo.
 
